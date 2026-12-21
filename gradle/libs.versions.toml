@@ -1,7 +1,7 @@
 [versions]
 paper-api = "1.16.5-R0.1-SNAPSHOT"
 shadow = "9.6.1"
-xseries = "14.0.0"
+xseries = "14.1.0"
 
 [libraries]
 paper-api = { module = "com.destroystokyo.paper:paper-api", version.ref = "paper-api" }
